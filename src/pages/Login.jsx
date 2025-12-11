@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { login } from "../redux/slices/authSlice"; // Import the login async thunk
-import { useNavigate } from "react-router-dom"; // To navigate after successful login
+import { useNavigate, Link } from "react-router-dom"; // To navigate after successful login
 import Swal from "sweetalert2"; // Import SweetAlert2
 
 // Login Component
@@ -104,12 +104,14 @@ const Login = () => {
         </form>
         <p className="mt-4 text-center text-gray-600">
           Don't have an account?{" "}
-          <a
-            href="/register"
+
+
+          <Link
+            to="/register"
             className="font-semibold text-red-600 hover:underline"
           >
             Register here
-          </a>
+          </Link>
         </p>
       </div>
     </div>
